@@ -1,0 +1,2 @@
+import { Link } from 'react-router-dom';
+export default function CategoryCard({category}){return <Link to={`/categories/${category.id}`} className="group rounded-2xl bg-white p-6 shadow-sm ring-1 ring-green-900/10 transition hover:-translate-y-1 hover:shadow-soft"><span className="text-4xl">{category.icon}</span><h3 className="mt-4 text-xl font-black text-ink group-hover:text-basil">{category.title}</h3><p className="mt-2 text-sm leading-6 text-ink/68">{category.description}</p></Link>}

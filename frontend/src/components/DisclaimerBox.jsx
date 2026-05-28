@@ -1,0 +1,2 @@
+import { Link } from 'react-router-dom'; import { disclaimerText } from '../data/fallbackData';
+export default function DisclaimerBox({children=disclaimerText,emergency=false}){return <div className={`rounded-2xl p-5 text-sm leading-6 ring-1 ${emergency?'bg-red-50 text-red-950 ring-red-200':'bg-amber-50 text-amber-950 ring-amber-200'}`}><p>{children}</p><Link to="/disclaimer" className="mt-2 inline-flex font-bold underline decoration-2 underline-offset-4">Read full disclaimer</Link></div>}

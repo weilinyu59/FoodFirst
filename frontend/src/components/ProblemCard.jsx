@@ -1,0 +1,2 @@
+import { Link } from 'react-router-dom';
+export default function ProblemCard({problem}){return <Link to={`/problems/${problem.id}`} className="group rounded-2xl bg-white p-6 shadow-sm ring-1 ring-green-900/10 transition hover:-translate-y-1 hover:shadow-soft"><span className="text-4xl">{problem.icon}</span><h3 className="mt-4 text-xl font-black text-ink group-hover:text-basil">{problem.title}</h3><p className="mt-2 text-sm leading-6 text-ink/68">{problem.description}</p></Link>}

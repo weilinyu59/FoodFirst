@@ -1,0 +1,1 @@
+export default function LoadingSpinner({label='Loading...'}){return <div className="flex items-center gap-3 rounded-2xl bg-white p-5 text-ink/70 shadow-sm ring-1 ring-green-900/10"><span className="h-5 w-5 animate-spin rounded-full border-2 border-basil border-t-transparent"/><span className="font-semibold">{label}</span></div>}
