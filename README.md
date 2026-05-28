@@ -1,4 +1,4 @@
-﻿# Food First
+# Food First
 
 Food First is a full-stack health, wellness, and food recommendation website that helps users find real-food ideas based on lifestyle groups and daily wellness concerns. It also includes an AI-powered community resource locator for finding nearby sample food, healthcare, mental health, housing, student support, and transportation resources using plain English.
 
